@@ -1,17 +1,9 @@
-<h1 align="center">Olá, eu sou o Nathan! 👋</h1>
+<h1 align="center">Olá, eu sou o Nathan Miyasaki! </h1>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=SEU-USUARIO-GITHUB&color=blue&style=flat-square" alt="contador de visitas" />
 </p>
-
-<p align="center">
-  Estudante de Engenharia de Software apaixonado por desenvolvimento, banco de dados e tecnologia. Sempre em busca de novos desafios e aprendizados práticos!
-</p>
-
 ---
-
-## 🚀 Stacks e Tecnologias
-
 ### ⚡ Tecnologias Atuais
 <div style="display: inline_block">
   <img align="center" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
@@ -50,10 +42,10 @@
 ## 🌐 Onde me encontrar
 
 <div align="center">
-  <a href="https://linkedin.com/in/SEU-LINKEDIN" target="_blank">
+  <a href="https://linkedin.com/in/nathanmiyasaki" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
-  <a href="mailto:SEU-EMAIL@gmail.com">
+  <a href="mailto:nathan.miyasaki03@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"/>
   </a>
 </div>
